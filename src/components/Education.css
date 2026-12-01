@@ -1,0 +1,224 @@
+.education {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(0, 10, 10, 0.9) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.education::after {
+  content: '⭐';
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  font-size: 100px;
+  color: rgba(220, 47, 2, 0.08);
+  z-index: 0;
+  pointer-events: none;
+  animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.education-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.education-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.education-card {
+  background: var(--bg-primary);
+  border-radius: 10px;
+  border: 2px solid var(--primary-color);
+  padding: 2rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(37, 99, 235, 0.1);
+}
+
+:root.dark .education-card {
+  background: linear-gradient(135deg, rgba(26, 26, 26, 0.8) 0%, rgba(10, 10, 10, 0.6) 100%);
+  border: 2px solid rgba(220, 47, 2, 0.3);
+  box-shadow: 0 5px 20px rgba(220, 47, 2, 0.1);
+}
+
+.education-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -50px;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, rgba(220, 47, 2, 0.2) 0%, transparent 70%);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.education-card:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 15px 40px rgba(220, 47, 2, 0.25);
+  transform: translateY(-8px);
+  background: linear-gradient(135deg, rgba(26, 26, 26, 0.95) 0%, rgba(10, 10, 10, 0.8) 100%);
+}
+
+.education-card:hover::before {
+  right: -30px;
+  background: radial-gradient(circle, rgba(0, 150, 199, 0.3) 0%, transparent 70%);
+}
+
+.education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.education-header h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin: 0;
+  flex: 1;
+  font-weight: 700;
+}
+
+.year {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  white-space: nowrap;
+  margin-left: 1rem;
+  box-shadow: 0 2px 8px rgba(220, 47, 2, 0.3);
+}
+
+.field {
+  color: var(--primary-color);
+  font-weight: 600;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.school {
+  color: var(--accent-color);
+  font-size: 0.95rem;
+  margin: 0.5rem 0 1rem 0;
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+}
+
+.details {
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  font-weight: 500;
+}
+
+:root.dark .details {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .education {
+    padding: 4rem 1.5rem;
+  }
+
+  .education-list {
+    grid-template-columns: 1fr;
+  }
+
+  .education-header {
+    flex-direction: column;
+  }
+
+  .year {
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+}
+
+/* Certifications CTA Button */
+.certifications-cta {
+  margin-top: 4rem;
+  text-align: center;
+  padding: 2rem;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  border: 2px solid var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+:root.dark .certifications-cta {
+  background: rgba(26, 26, 26, 0.5);
+}
+
+.certifications-cta:hover {
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+  transform: translateY(-3px);
+}
+
+:root.dark .certifications-cta:hover {
+  box-shadow: 0 10px 30px rgba(220, 47, 2, 0.15);
+}
+
+.certifications-cta h3 {
+  color: #0d1b2a;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+:root.dark .certifications-cta h3 {
+  color: var(--text-primary);
+}
+
+.certifications-cta p {
+  color: #374151;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+:root.dark .certifications-cta p {
+  color: var(--text-secondary);
+}
+
+.view-cert-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  color: white;
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.view-cert-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+:root.dark .view-cert-btn:hover {
+  box-shadow: 0 8px 20px rgba(220, 47, 2, 0.3);
+}
