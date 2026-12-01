@@ -1,6 +1,18 @@
 import { useState } from 'react'
 import './Certifications.css'
 
+import az900Image from '../assets/certifications/BoobalanAz900.jpg'
+import outSystemsImage from '../assets/certifications/Boobalan S OutSystems Certificate.jpg'
+import claudeImage from '../assets/certifications/BoobalanClaude.jpg'
+import ibmDVImage from '../assets/certifications/IBM DV0151EN Certificate _ Cognitive Class.jpg'
+import ibmRImage from '../assets/certifications/IBM Data Visualization Using R Certification.jpg'
+import ibmBadgeImage from '../assets/certifications/IBM Data Visualization Using R Badge.jpg'
+import dbmsImage from '../assets/certifications/DBMS certificate.jpg'
+import internImage from '../assets/certifications/Boobalan S_Intern Certificate.jpg'
+import mlAlgorithmImage from '../assets/certifications/Ml Algorithm Great learning.jpg'
+import mlApplicationImage from '../assets/certifications/Ml Application Great learning.jpg'
+import leadershipImage from '../assets/certifications/Youth Leadership-2023.jpg'
+
 export default function Certifications() {
   const [selectedImage, setSelectedImage] = useState(null)
   
@@ -12,7 +24,7 @@ export default function Certifications() {
       certificates: [
         {
           title: 'Microsoft Azure Fundamentals - AZ-900',
-          image: 'src/assets/certifications/BoobalanAz900.jpg',
+          image: az900Image,
           downloadable: false
         }
       ]
@@ -24,12 +36,12 @@ export default function Certifications() {
       certificates: [
         {
           title: 'OutSystems Associate Level - ODC',
-          image: 'src/assets/certifications/Boobalan S OutSystems Certificate.jpg',
+          image: outSystemsImage,
           downloadable: false
         },
         {
           title: 'OutSystems Associate Level - O11',
-          image: 'src/assets/certifications/Boobalan S OutSystems Certificate.jpg',
+          image: outSystemsImage,
           downloadable: false
         }
       ]
@@ -41,7 +53,7 @@ export default function Certifications() {
       certificates: [
         {
           title: 'Claude Developer Foundations',
-          image: 'src/assets/certifications/BoobalanClaude.jpg',
+          image: claudeImage,
           downloadable: false
         }
       ]
@@ -53,17 +65,17 @@ export default function Certifications() {
       certificates: [
         {
           title: 'IBM DV0151EN Certificate - Cognitive Class',
-          image: 'src/assets/certifications/IBM DV0151EN Certificate _ Cognitive Class.jpg',
+          image: ibmDVImage,
           downloadable: false
         },
         {
           title: 'IBM Data Visualization Using R',
-          image: 'src/assets/certifications/IBM Data Visualization Using R Certification.jpg',
+          image: ibmRImage,
           downloadable: false
         },
         {
           title: 'IBM Data Visualization Using R Badge',
-          image: 'src/assets/certifications/IBM Data Visualization Using R Badge.jpg',
+          image: ibmBadgeImage,
           downloadable: false
         }
       ]
@@ -75,7 +87,7 @@ export default function Certifications() {
       certificates: [
         {
           title: 'Scaler - Database Management Systems',
-          image: 'src/assets/certifications/DBMS certificate.jpg',
+          image: dbmsImage,
           downloadable: false
         }
       ]
@@ -87,7 +99,7 @@ export default function Certifications() {
       certificates: [
         {
           title: 'Machine Learning Internship Certificate',
-          image: 'src/assets/certifications/Boobalan S_Intern Certificate.jpg',
+          image: internImage,
           downloadable: false
         }
       ]
@@ -99,12 +111,12 @@ export default function Certifications() {
       certificates: [
         {
           title: 'ML Algorithms - Great Learning',
-          image: 'src/assets/certifications/Ml Algorithm Great learning.jpg',
+          image: mlAlgorithmImage,
           downloadable: false
         },
         {
           title: 'ML Applications - Great Learning',
-          image: 'src/assets/certifications/Ml Application Great learning.jpg',
+          image: mlApplicationImage,
           downloadable: false
         }
       ]
@@ -116,7 +128,7 @@ export default function Certifications() {
       certificates: [
         {
           title: 'Youth Leadership Program - 2023',
-          image: 'src/assets/certifications/Youth Leadership-2023.jpg',
+          image: leadershipImage,
           downloadable: false
         }
       ]
@@ -146,7 +158,7 @@ export default function Certifications() {
               <h3>Download Resume</h3>
               <p>View my complete professional profile and experience</p>
             </div>
-            <a href="/documents/Resume.pdf" download className="resume-download-btn">
+            <a href={`${import.meta.env.BASE_URL}documents/Resume.pdf`} download className="resume-download-btn">
               Download PDF
             </a>
           </div>

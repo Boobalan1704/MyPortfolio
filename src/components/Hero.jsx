@@ -1,11 +1,12 @@
 import './Hero.css'
+import profileImage from '../assets/BoobalanProfile.jpg'
 
 export default function Hero() {
   return (
     <section id="home" className="hero">
       <div className="hero-content">
         <div className="hero-profile">
-          <img src="src/assets/BoobalanProfile.jpg" alt="Boobalan Somasundharam" className="profile-image" />
+          <img src={profileImage} alt="Boobalan Somasundharam" className="profile-image" />
         </div>
         <div className="hero-text">
           <h1 className="hero-title">BOOBALAN SOMASUNDHARAM</h1>
