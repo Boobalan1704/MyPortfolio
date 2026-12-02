@@ -15,13 +15,6 @@ export default function Experience() {
       company: 'TATA CONSULTANCY SERVICES (TCS)',
       period: '2024 – Present',
       description: 'Developed enterprise applications by translating business requirements into functional features and reusable components. Built responsive interfaces, implemented REST API integrations and worked with SQL Server to retrieve, process and maintain application data. Enhanced existing functionality and collaborated through Agile sprint activities to deliver development milestones.'
-    },
-    {
-      id: 3,
-      role: 'Full Stack Developer',
-      company: 'Academic & Side Projects',
-      period: '2022 – 2024',
-      description: 'Built IoT systems, reservation systems, and chatbots using Python, JavaScript, HTML, CSS. Implemented database management and API integrations. Performed automation testing using Selenium. Hands-on ML experience through Google Colab projects.'
     }
   ]
 

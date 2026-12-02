@@ -21,8 +21,8 @@ export default function Navbar() {
           <a href="#home" onClick={handleNavClick}>Home</a>
           <a href="#about" onClick={handleNavClick}>About</a>
           <a href="#skills" onClick={handleNavClick}>Skills</a>
-          <a href="#projects" onClick={handleNavClick}>Projects</a>
           <a href="#experience" onClick={handleNavClick}>Experience</a>
+          <a href="#projects" onClick={handleNavClick}>Projects</a>
           <a href="#education" onClick={handleNavClick}>Education</a>
           <a href="#certifications" onClick={handleNavClick}>Certifications</a>
           <a href="#contact" onClick={handleNavClick}>Contact</a>

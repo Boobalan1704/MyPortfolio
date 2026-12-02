@@ -113,6 +113,26 @@
   overflow-wrap: anywhere;
 }
 
+.footer {
+  width: 100%;
+  margin-top: 5rem;
+  padding: 1.25rem 1rem;
+  text-align: center;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.footer p {
+  margin: 0;
+  color: rgba(51, 65, 85, 0.48);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.25px;
+}
+
+:root.dark .footer p {
+  color: rgba(255, 255, 255, 0.38);
+}
+
 @media (max-width: 768px) {
   .contact {
     padding: 4rem 1.25rem;
@@ -134,5 +154,14 @@
   .contact-link .icon {
     width: 32px;
     height: 32px;
+  }
+
+  .footer {
+    margin-top: 3.5rem;
+    padding: 1rem 0.75rem;
+  }
+
+  .footer p {
+    font-size: 0.72rem;
   }
 }
